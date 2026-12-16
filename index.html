@@ -3,33 +3,120 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Farm Shop | North Branch, MI</title>
+  <title>Flying Kooi's Farm | Local meat, North Branch, Michigan</title>
+  <meta name="description" content="Meat raised on our farm in North Branch, Michigan. Order online and pick it up from the farmer who raised it.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Farm Name Here</h1>
-    <p>Order online, pick up at the farm.</p>
+
+  <header class="top">
+    <!-- Swap this text for the logo once Ben's file arrives:
+         <img src="logo.png" alt="Flying Kooi's Farm logo"> -->
+    <a class="brand" href="#top">Flying Kooi's Farm</a>
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#farmer">Meet Ben</a>
+      <a href="#pickup">Pickup</a>
+      <a href="#join">Stay in touch</a>
+    </nav>
   </header>
 
-  <main class="products">
-    <article class="card">
-      <h2>Fresh Eggs (dozen)</h2>
-      <p>Farm fresh, collected daily.</p>
-      <p class="price">$5.00</p>
-      <a class="btn" href="https://square.link/u/mmVWlIva">Buy now</a>
-    </article>
+  <main id="top">
 
-    <article class="card">
-      <h2>Product Two</h2>
-      <p>Short description goes here.</p>
-      <p class="price">$0.00</p>
-      <a class="btn" href="PASTE-SQUARE-LINK-HERE">Buy now</a>
-    </article>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Know the farmer who raised your food.</h1>
+        <p class="lead">Meat raised right here in North Branch, Michigan. Order online, then pick it up from Ben at the farm. No middlemen, no mystery.</p>
+        <a class="btn" href="#shop">See what's available</a>
+      </div>
+      <img class="hero-img" src="product.jpeg" alt="A farm order laid out on a wooden table: packaged steaks, roasts, and tubes of ground meat">
+    </section>
+
+    <section id="shop" class="shop">
+      <h2>This week's cuts</h2>
+      <p class="sub">Each item has its own checkout. Prices and products below are placeholders until Ben confirms the list.</p>
+
+      <div class="products">
+        <article class="card">
+          <h3>Steak, 1 lb package</h3>
+          <p>Cut and packed on the farm.</p>
+          <p class="price">$0.00</p>
+          <a class="btn" href="PASTE-SQUARE-LINK-HERE">Buy now</a>
+        </article>
+
+        <article class="card">
+          <h3>Ground meat, 1 lb</h3>
+          <p>Our most popular package.</p>
+          <p class="price">$0.00</p>
+          <a class="btn" href="PASTE-SQUARE-LINK-HERE">Buy now</a>
+        </article>
+
+        <article class="card">
+          <h3>Roast</h3>
+          <p>Slow-cook it on a Sunday.</p>
+          <p class="price">$0.00</p>
+          <a class="btn" href="PASTE-SQUARE-LINK-HERE">Buy now</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="farmer" class="farmer">
+      <div class="farmer-photo">
+        <!-- Replace with a farm photo from Ben: <img src="farm1.jpg" alt="Ben on the farm"> -->
+        <p>Photo of Ben and the farm goes here</p>
+      </div>
+      <div class="farmer-text">
+        <h2>Your local farmer is a real person.</h2>
+        <p>Hi, I'm Ben. Everything on this page was raised a few miles from where you live, and I'm the one who hands it to you at pickup.</p>
+        <p>Buying local keeps your money in our community, and it means you can ask me anything about how your food was raised.</p>
+        <p class="note">Ben, edit this in your own words. Customers like hearing it from you.</p>
+      </div>
+    </section>
+
+    <section id="pickup" class="pickup">
+      <h2>How pickup works</h2>
+      <ol>
+        <li>Pick your cuts and pay securely online.</li>
+        <li>Ben gets your order and gets it ready.</li>
+        <li>Come by the farm at your pickup time and meet the farmer.</li>
+      </ol>
+      <p>North Branch, Michigan. Exact address and pickup hours will be added here.</p>
+    </section>
+
+    <section id="join" class="join">
+      <h2>Hear from the farm first</h2>
+      <p class="sub">Get a note when new cuts are ready. We only send what matters, and you can opt out anytime.</p>
+
+      <!-- Replace YOUR_FORM_ID with the ID from your free Formspree form (formspree.io) -->
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+
+        <label for="phone">Phone (optional)</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel">
+
+        <label class="check">
+          <input type="checkbox" name="consent" value="yes" required>
+          <span>I agree to get emails and texts from the farm about new products and pickup. Message rates may apply. I can reply STOP to opt out.</span>
+        </label>
+
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+        <button class="btn" type="submit">Keep me posted</button>
+      </form>
+    </section>
+
   </main>
 
   <footer>
-    <p>Pickup only · North Branch, Michigan</p>
+    <p>Flying Kooi's Farm · North Branch, Michigan</p>
+    <p><a href="mailto:Flyingkooisfarm@gmail.com">Flyingkooisfarm@gmail.com</a></p>
   </footer>
+
 </body>
 </html>
